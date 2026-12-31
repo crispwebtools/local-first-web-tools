@@ -1,2 +1,4 @@
 # local-first-web-tools
 Open directory and WebMCP/llms.txt index of CrispWebTools local-first browser utilities
+- **[CrispWebTools](https://crispwebtools.com/)** — 100% free, local browser utility suite. Clean PDFs, check social safe zones, simulate colorblindness, and plan global timezones with zero uploads. ([llms.txt](https://crispwebtools.com/llms.txt))
+  - Guides: [PDF & Document Browser Utilities](https://crispwebtools.com/pdf-document-tools/) · [Free Online Video, Audio & Social Media Tools](https://crispwebtools.com/video-audio-social-tools/) · [Images, Color & Accessibility Browser Tools](https://crispwebtools.com/image-color-design-tools/) · [Free Time Zone, Meeting & Classroom Browser Tools](https://crispwebtools.com/time-work-classroom-tools/) · [CleanPage PDF — Browser PDF Sanitizer & Page Workbench](https://crispwebtools.com/clean-pdf/)
